@@ -69,7 +69,7 @@ docker exec -u git "$CONTAINER" gitea admin user create \
 # fresh API token each run (idempotent-ish: name must be unique, so include epoch)
 TOKEN=$(curl -s -X POST "$GITEA_URL/api/v1/users/$GITEA_USER/tokens" \
   -u "$GITEA_USER:$GITEA_PASS" -H 'Content-Type: application/json' \
-  -d "{\"name\":\"renovate-$(date +%s)\",\"scopes\":[\"write:repository\",\"write:user\",\"write:issue\"]}" \
+  -d "{\"name\":\"renovate-$(date +%s)\",\"scopes\":[\"write:repository\",\"write:user\",\"write:issue\",\"read:organization\"]}" \
   | node "$SCRIPT_DIR/lib/json-get.js" - 'j.sha1')
 echo "$TOKEN" > "$TMP/gitea-token.txt"
 
