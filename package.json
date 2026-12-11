@@ -6,7 +6,7 @@
     "postinstall": "aio plugins:install @adobe/aio-cli-plugin-cloudmanager || true"
   },
   "devDependencies": {
-    "@adobe/aio-cli": "11.2.0",
+    "@adobe/aio-cli": "12.0.0",
     "renovate": "45.12.1"
   }
 }
