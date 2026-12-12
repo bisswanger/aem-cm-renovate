@@ -7,6 +7,6 @@
   },
   "devDependencies": {
     "@adobe/aio-cli": "11.2.0",
-    "renovate": "45.12.1"
+    "renovate": "45.30.3"
   }
 }
